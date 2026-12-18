@@ -1174,6 +1174,16 @@ const App: React.FC = () => {
             </div>
         </header>
 
+        <aside id="web-version-notice" lang="en" aria-label="iOS app announcement" data-no-flip className="mx-4 mt-2 sm:mx-6 relative z-10 flex min-w-0 flex-wrap items-center justify-between gap-x-4 gap-y-2 rounded-2xl border px-4 py-2.5 border-amber-400/40 bg-[#231a0d] text-amber-50">
+          <div className="min-w-0">
+            <strong className="block text-sm font-bold">Now on iOS</strong>
+            <p className="mt-0.5 text-xs leading-relaxed text-amber-100/85">This web version will no longer receive updates.</p>
+          </div>
+          <a href="https://apps.apple.com/no/app/beat-the-odds-coin-flipper/id6761764348" aria-label="Get Beat the Odds on the App Store" className="inline-flex min-h-[44px] shrink-0 items-center rounded-full px-3 text-xs font-bold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 bg-amber-300 text-[#291801] hover:bg-amber-200 focus-visible:outline-amber-300">
+            View on the App Store
+          </a>
+        </aside>
+
         <main className="flex-1 flex flex-col items-center justify-center relative z-10 py-10 md:py-0">
             {hasWon ? (
                 <div className="text-center animate-fade-in space-y-4 md:space-y-6 bg-noir-900/90 p-6 md:p-12 border-2 border-amber-500/30 rounded-xl backdrop-blur-md shadow-[0_0_50px_rgba(0,0,0,0.8)] relative overflow-hidden group max-w-lg mx-4">
