@@ -898,7 +898,8 @@ const App: React.FC = () => {
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-        if ((e.target as HTMLElement).tagName === 'INPUT') return;
+        const target = e.target;
+        if (target instanceof HTMLElement && (target.tagName === 'INPUT' || target.closest('#web-version-notice'))) return;
         if (e.code === 'Space') { e.preventDefault(); if (!modalOpenRef.current) handleFlip(); }
     };
     window.addEventListener('keydown', handleKeyDown);
